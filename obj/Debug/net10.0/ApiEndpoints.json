@@ -1,0 +1,81 @@
+[
+  {
+    "ContainingType": "Repository.Controllers.AppController",
+    "Method": "Get",
+    "RelativePath": "api/App",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Repository.Controllers.AppController",
+    "Method": "CreateApp",
+    "RelativePath": "api/App",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "created",
+        "Type": "Repository.Dtos.AppCreate",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Repository.Controllers.AppController",
+    "Method": "Getbyid",
+    "RelativePath": "api/App/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Repository.Controllers.AppController",
+    "Method": "EditApp",
+    "RelativePath": "api/App/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "edited",
+        "Type": "Repository.Dtos.AppCreate",
+        "IsRequired": true
+      },
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Repository.Controllers.AppController",
+    "Method": "DeleteApp",
+    "RelativePath": "api/App/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

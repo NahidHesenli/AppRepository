@@ -1,0 +1,200 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vivex\\Desktop\\deneme\\Repository\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A90357F5-6313-9AE0-10A2-12212F8BF849}|Repository.csproj|c:\\users\\vivex\\desktop\\deneme\\repository\\interfaces\\iapprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A90357F5-6313-9AE0-10A2-12212F8BF849}|Repository.csproj|solutionrelative:interfaces\\iapprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A90357F5-6313-9AE0-10A2-12212F8BF849}|Repository.csproj|c:\\users\\vivex\\desktop\\deneme\\repository\\repositories\\apprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A90357F5-6313-9AE0-10A2-12212F8BF849}|Repository.csproj|solutionrelative:repositories\\apprepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A90357F5-6313-9AE0-10A2-12212F8BF849}|Repository.csproj|c:\\users\\vivex\\desktop\\deneme\\repository\\controllers\\appcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A90357F5-6313-9AE0-10A2-12212F8BF849}|Repository.csproj|solutionrelative:controllers\\appcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A90357F5-6313-9AE0-10A2-12212F8BF849}|Repository.csproj|c:\\users\\vivex\\desktop\\deneme\\repository\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A90357F5-6313-9AE0-10A2-12212F8BF849}|Repository.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A90357F5-6313-9AE0-10A2-12212F8BF849}|Repository.csproj|c:\\users\\vivex\\desktop\\deneme\\repository\\repository.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A90357F5-6313-9AE0-10A2-12212F8BF849}|Repository.csproj|solutionrelative:repository.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A90357F5-6313-9AE0-10A2-12212F8BF849}|Repository.csproj|c:\\users\\vivex\\desktop\\deneme\\repository\\mappers\\appmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A90357F5-6313-9AE0-10A2-12212F8BF849}|Repository.csproj|solutionrelative:mappers\\appmapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A90357F5-6313-9AE0-10A2-12212F8BF849}|Repository.csproj|c:\\users\\vivex\\desktop\\deneme\\repository\\dtos\\appread.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A90357F5-6313-9AE0-10A2-12212F8BF849}|Repository.csproj|solutionrelative:dtos\\appread.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A90357F5-6313-9AE0-10A2-12212F8BF849}|Repository.csproj|c:\\users\\vivex\\desktop\\deneme\\repository\\dtos\\appcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A90357F5-6313-9AE0-10A2-12212F8BF849}|Repository.csproj|solutionrelative:dtos\\appcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A90357F5-6313-9AE0-10A2-12212F8BF849}|Repository.csproj|c:\\users\\vivex\\desktop\\deneme\\repository\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A90357F5-6313-9AE0-10A2-12212F8BF849}|Repository.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A90357F5-6313-9AE0-10A2-12212F8BF849}|Repository.csproj|c:\\users\\vivex\\desktop\\deneme\\repository\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A90357F5-6313-9AE0-10A2-12212F8BF849}|Repository.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A90357F5-6313-9AE0-10A2-12212F8BF849}|Repository.csproj|c:\\users\\vivex\\desktop\\deneme\\repository\\models\\app.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A90357F5-6313-9AE0-10A2-12212F8BF849}|Repository.csproj|solutionrelative:models\\app.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppRepository.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\deneme\\Repository\\Repositories\\AppRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\AppRepository.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\deneme\\Repository\\Repositories\\AppRepository.cs",
+              "RelativeToolTip": "Repositories\\AppRepository.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwA8AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T18:50:10.405Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IAppRepository.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\deneme\\Repository\\Interfaces\\IAppRepository.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IAppRepository.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\deneme\\Repository\\Interfaces\\IAppRepository.cs",
+              "RelativeToolTip": "Interfaces\\IAppRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T18:49:39.249Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Repository.csproj",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\deneme\\Repository\\Repository.csproj",
+              "RelativeDocumentMoniker": "Repository.csproj",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\deneme\\Repository\\Repository.csproj",
+              "RelativeToolTip": "Repository.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-10T17:29:49.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppMapper.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\deneme\\Repository\\Mappers\\AppMapper.cs",
+              "RelativeDocumentMoniker": "Mappers\\AppMapper.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\deneme\\Repository\\Mappers\\AppMapper.cs",
+              "RelativeToolTip": "Mappers\\AppMapper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T16:19:24.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppRead.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\deneme\\Repository\\Dtos\\AppRead.cs",
+              "RelativeDocumentMoniker": "Dtos\\AppRead.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\deneme\\Repository\\Dtos\\AppRead.cs",
+              "RelativeToolTip": "Dtos\\AppRead.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T16:15:57.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AppCreate.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\deneme\\Repository\\Dtos\\AppCreate.cs",
+              "RelativeDocumentMoniker": "Dtos\\AppCreate.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\deneme\\Repository\\Dtos\\AppCreate.cs",
+              "RelativeToolTip": "Dtos\\AppCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T16:15:46.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\deneme\\Repository\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\deneme\\Repository\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-10T16:12:43.607Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ApplicationDBContext.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\deneme\\Repository\\Data\\ApplicationDBContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDBContext.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\deneme\\Repository\\Data\\ApplicationDBContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T16:10:34.208Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppController.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\deneme\\Repository\\Controllers\\AppController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AppController.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\deneme\\Repository\\Controllers\\AppController.cs",
+              "RelativeToolTip": "Controllers\\AppController.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T16:10:10.372Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "App.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\deneme\\Repository\\Models\\App.cs",
+              "RelativeDocumentMoniker": "Models\\App.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\deneme\\Repository\\Models\\App.cs",
+              "RelativeToolTip": "Models\\App.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T15:55:13.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\vivex\\Desktop\\deneme\\Repository\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\vivex\\Desktop\\deneme\\Repository\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T15:52:58.202Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
